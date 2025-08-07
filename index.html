@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE GREATEST HEIST IN HISTORY - 2008 Global Financial Crisis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="presentation-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="playPauseBtn" class="control-btn">
+                <span id="playPauseIcon">⏸️</span>
+            </button>
+            <button id="prevBtn" class="control-btn">⬅️</button>
+            <button id="nextBtn" class="control-btn">➡️</button>
+            <div class="speed-controls">
+                <button class="speed-btn" data-speed="1">1x</button>
+                <button class="speed-btn active" data-speed="1.5">1.5x</button>
+                <button class="speed-btn" data-speed="2">2x</button>
+            </div>
+            <div class="slide-counter">
+                <span id="currentSlide">1</span> / <span id="totalSlides">12</span>
+            </div>
+        </div>
+
+        <!-- Slides -->
+        <div class="slide-container">
+            <!-- Slide 1: Title -->
+            <div class="slide active" data-duration="40">
+                <div class="slide-background slide-bg-wallstreet"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1 class="title-main">THE GREATEST HEIST IN HISTORY</h1>
+                    <h2 class="title-subtitle">How Wall Street Nearly Broke the World</h2>
+                    <p class="title-tagline">The 2008 Global Financial Crisis - A Story of Greed, Lies, and Epic Failures</p>
+                    <div class="title-stats">
+                        <div class="title-stat">$20+ Trillion Lost</div>
+                        <div class="title-stat">30+ Million Jobs Gone</div>
+                        <div class="title-stat">One Epic Meltdown</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Prologue -->
+            <div class="slide" data-duration="40">
+                <div class="slide-background slide-bg-housing"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE SETUP</h1>
+                    <h2>Once upon a time, in a land called America...</h2>
+                    <div class="narrative-text">
+                        <p>The year was 2000. The internet bubble had just burst, the economy was shaky, and what did our brilliant leaders decide to do?</p>
+                        <p class="sarcasm">"Let's get EVERYONE to buy houses! What could go wrong?"</p>
+                    </div>
+                    <div class="stat-highlight">
+                        <div class="big-stat">64% → 69.2%</div>
+                        <div class="stat-description">Home ownership rate (1994-2004)</div>
+                        <div class="sarcasm-note">*Spoiler alert: Everything could go wrong*</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: The Villains -->
+            <div class="slide" data-duration="40">
+                <div class="slide-background slide-bg-corporate"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>MEET THE VILLAINS</h1>
+                    <h2>The "Too Big to Fail" Gang</h2>
+                    <div class="villains-grid">
+                        <div class="villain-card">
+                            <div class="villain-name">Lehman Brothers</div>
+                            <div class="villain-role">The "Smartest Guys in the Room"</div>
+                            <div class="villain-fate">Spoiler: They weren't.</div>
+                        </div>
+                        <div class="villain-card">
+                            <div class="villain-name">Bear Stearns</div>
+                            <div class="villain-role">Masters of Risk Management</div>
+                            <div class="villain-fate">Risk managed them right into the ground</div>
+                        </div>
+                        <div class="villain-card">
+                            <div class="villain-name">Washington Mutual</div>
+                            <div class="villain-role">The "Biggest Savings Bank"</div>
+                            <div class="villain-fate">Saved exactly nothing</div>
+                        </div>
+                        <div class="villain-card">
+                            <div class="villain-name">AIG</div>
+                            <div class="villain-role">Insurance for Everything</div>
+                            <div class="villain-fate">Except insuring themselves</div>
+                        </div>
+                    </div>
+                    <p class="narrator-text">"These financial giants were about to become financial fossils..."</p>
+                </div>
+            </div>
+
+            <!-- Slide 4: Subprime Mortgages - FIXED NINJA LOANS -->
+            <div class="slide" data-duration="45">
+                <div class="slide-background slide-bg-foreclosure"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE MAGIC TRICK</h1>
+                    <h2>Subprime Mortgages: The "Everyone Gets a House!" Scam</h2>
+                    <div class="analogy-box">
+                        <div class="analogy-title">Think of it like this:</div>
+                        <div class="analogy-text">Lending money to someone who can't pay it back is like lending your car to someone who's already crashed three cars. But hey, they REALLY want to drive!</div>
+                    </div>
+                    <div class="ninja-section">
+                        <h3>Introducing: NINJA Loans!</h3>
+                        <div class="ninja-breakdown">
+                            <div class="ninja-item">
+                                <span class="ninja-letter">N</span>
+                                <span class="ninja-desc">No Income</span>
+                            </div>
+                            <div class="ninja-item">
+                                <span class="ninja-letter">I</span>
+                                <span class="ninja-desc">No Job</span>
+                            </div>
+                            <div class="ninja-item">
+                                <span class="ninja-letter">N</span>
+                                <span class="ninja-desc">No Assets</span>
+                            </div>
+                            <div class="ninja-item">
+                                <span class="ninja-letter">J</span>
+                                <span class="ninja-desc">Just sign here!</span>
+                            </div>
+                            <div class="ninja-item">
+                                <span class="ninja-letter">A</span>
+                                <span class="ninja-desc">Approved!</span>
+                            </div>
+                        </div>
+                        <p class="sarcasm">"Brilliant idea - lend money to people who literally have nothing. What's the worst that could happen?"</p>
+                    </div>
+                    <div class="reference">Source: Federal Reserve Bank of St. Louis Economic Data (FRED)</div>
+                </div>
+            </div>
+
+            <!-- Slide 5: The Alchemy -->
+            <div class="slide" data-duration="45">
+                <div class="slide-background slide-bg-charts"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE ALCHEMY</h1>
+                    <h2>Turning Trash Into "Gold"</h2>
+                    <div class="alchemy-process">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-title">Take Crappy Mortgages</div>
+                            <div class="step-desc">Bundle them together</div>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-title">Call it MBS</div>
+                            <div class="step-desc">(Mortgage-Backed Securities)</div>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-title">Bundle Those Too!</div>
+                            <div class="step-desc">Create CDOs (Collateralized Debt Obligations)</div>
+                        </div>
+                    </div>
+                    <div class="analogy-box">
+                        <div class="analogy-title">The Smoothie Analogy:</div>
+                        <div class="analogy-text">It's like making a smoothie out of rotten fruit, then making another smoothie out of those rotten smoothies, and calling it "Premium Health Food"</div>
+                    </div>
+                    <p class="narrator-text">"Wall Street had discovered financial alchemy - turning lead into fool's gold!"</p>
+                    <div class="reference">Source: Bank for International Settlements - Global Financial Statistics</div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Rating Agencies -->
+            <div class="slide" data-duration="40">
+                <div class="slide-background slide-bg-corporate"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE ENABLERS</h1>
+                    <h2>Credit Rating Agencies: The "Honest" Referees</h2>
+                    <div class="rating-scandal">
+                        <div class="rating-before">
+                            <h3>What They Were Supposed To Do:</h3>
+                            <p>Give honest, unbiased ratings of financial products</p>
+                        </div>
+                        <div class="rating-after">
+                            <h3>What They Actually Did:</h3>
+                            <p>Give AAA ratings to junk in exchange for fat paychecks</p>
+                        </div>
+                    </div>
+                    <div class="analogy-box">
+                        <div class="analogy-title">It's like:</div>
+                        <div class="analogy-text">Letting the fox not only guard the henhouse, but also rate the security of the henhouse. And surprise! Everything gets 5 stars!</div>
+                    </div>
+                    <div class="scandal-stats">
+                        <div class="scandal-stat">
+                            <div class="stat-number">83%</div>
+                            <div class="stat-desc">of AAA-rated mortgage securities were downgraded to junk within 2 years</div>
+                        </div>
+                    </div>
+                    <p class="sarcasm">"Conflict of interest? What conflict of interest? 💰"</p>
+                    <div class="reference">Source: Congressional Budget Office - Economic Impact Studies</div>
+                </div>
+            </div>
+
+            <!-- Slide 7: House of Cards -->
+            <div class="slide" data-duration="45">
+                <div class="slide-background slide-bg-rising-charts"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE HOUSE OF CARDS GROWS</h1>
+                    <h2>2006: Peak Madness</h2>
+                    <div class="madness-stats">
+                        <div class="madness-stat">
+                            <div class="stat-number">40:1</div>
+                            <div class="stat-desc">Leverage ratios at some banks</div>
+                            <div class="stat-sarcasm">For every $1 they had, they borrowed $40. Totally safe!</div>
+                        </div>
+                        <div class="madness-stat">
+                            <div class="stat-number">$4.5T</div>
+                            <div class="stat-desc">Total mortgage-backed securities market</div>
+                            <div class="stat-sarcasm">Built on a foundation of lies and wishful thinking</div>
+                        </div>
+                    </div>
+                    <div class="house-of-cards-visual">
+                        <div class="card-level">Global Banking System</div>
+                        <div class="card-level">Insurance Companies</div>
+                        <div class="card-level">Investment Banks</div>
+                        <div class="card-level">Mortgage-Backed Securities</div>
+                        <div class="card-level foundation">Subprime Mortgages</div>
+                    </div>
+                    <p class="narrator-text">"When everyone's getting rich, who wants to ask uncomfortable questions? Spoiler: They should have."</p>
+                    <div class="reference">Source: Federal Reserve Board - Flow of Funds Accounts</div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Bear Stearns -->
+            <div class="slide" data-duration="40">
+                <div class="slide-background slide-bg-financial-distress"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE FIRST DOMINO</h1>
+                    <h2>Bear Stearns: The Canary in the Coal Mine</h2>
+                    <div class="timeline-event">
+                        <div class="event-date">March 2008</div>
+                        <div class="event-title">Bear Stearns Collapses</div>
+                    </div>
+                    <div class="collapse-stats">
+                        <div class="collapse-before">
+                            <h3>March 2007</h3>
+                            <div class="value">$20 Billion</div>
+                            <div class="label">Market Value</div>
+                        </div>
+                        <div class="collapse-arrow">💥</div>
+                        <div class="collapse-after">
+                            <h3>March 2008</h3>
+                            <div class="value">$2.2 Billion</div>
+                            <div class="label">Sale Price to JPMorgan</div>
+                        </div>
+                    </div>
+                    <div class="analogy-box">
+                        <div class="analogy-text">That's like your house going from being worth $200,000 to $22,000 in one year. Except this "house" employed 15,000 people.</div>
+                    </div>
+                    <p class="sarcasm">"The canary in the coal mine... if the canary was worth $20 billion and its death meant everyone was about to suffocate."</p>
+                    <div class="reference">Source: Federal Deposit Insurance Corporation (FDIC) - Failed Bank List</div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Lehman Brothers -->
+            <div class="slide" data-duration="50">
+                <div class="slide-background slide-bg-lehman"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE BIG ONE</h1>
+                    <h2>Lehman Brothers: Too Big to Fail?</h2>
+                    <div class="lehman-date">September 15, 2008</div>
+                    <div class="death-stats">
+                        <div class="death-stat">
+                            <div class="stat-number">$613 Billion</div>
+                            <div class="stat-desc">Total Debt</div>
+                            <div class="stat-note">Largest bankruptcy in US history</div>
+                        </div>
+                        <div class="death-stat">
+                            <div class="stat-number">25,000</div>
+                            <div class="stat-desc">Jobs Lost Immediately</div>
+                            <div class="stat-note">Employees carrying boxes became the symbol of the crisis</div>
+                        </div>
+                    </div>
+                    <div class="dramatic-moment">
+                        <p class="big-text">"Too big to fail?"</p>
+                        <p class="bigger-text">Meet Lehman Brothers.</p>
+                        <p class="biggest-text">TOO BIG TO SAVE.</p>
+                    </div>
+                    <div class="market-panic">
+                        <h3>Global Market Reaction:</h3>
+                        <div class="panic-stats">
+                            <span>Dow Jones: -504 points</span>
+                            <span>Credit markets: FROZEN</span>
+                            <span>Global panic: ACTIVATED</span>
+                        </div>
+                    </div>
+                    <div class="reference">Source: Bureau of Labor Statistics - Employment Statistics</div>
+                </div>
+            </div>
+
+            <!-- Slide 10: The Contagion -->
+            <div class="slide" data-duration="45">
+                <div class="slide-background slide-bg-falling-arrow"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE CONTAGION</h1>
+                    <h2>When Dominos Fall Like... Well, Dominos</h2>
+                    <div class="contagion-timeline">
+                        <div class="contagion-event">
+                            <div class="event-date">Sept 16</div>
+                            <div class="event-name">AIG</div>
+                            <div class="event-impact">$85B bailout</div>
+                        </div>
+                        <div class="contagion-event">
+                            <div class="event-date">Sept 26</div>
+                            <div class="event-name">Washington Mutual</div>
+                            <div class="event-impact">$307B failure</div>
+                        </div>
+                        <div class="contagion-event">
+                            <div class="event-date">Oct-Dec</div>
+                            <div class="event-name">Global Markets</div>
+                            <div class="event-impact">57% crash</div>
+                        </div>
+                    </div>
+                    <div class="human-impact">
+                        <h3>The Human Cost:</h3>
+                        <div class="impact-grid">
+                            <div class="impact-stat">
+                                <div class="impact-number">10%</div>
+                                <div class="impact-label">Unemployment Rate</div>
+                            </div>
+                            <div class="impact-stat">
+                                <div class="impact-number">3.8M</div>
+                                <div class="impact-label">Foreclosures</div>
+                            </div>
+                            <div class="impact-stat">
+                                <div class="impact-number">$16T</div>
+                                <div class="impact-label">Wealth Lost</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="sarcasm">"When Wall Street sneezes, the world doesn't just catch a cold - it gets pneumonia, loses its job, and gets evicted."</p>
+                    <div class="reference">Source: International Monetary Fund - World Economic Outlook</div>
+                </div>
+            </div>
+
+            <!-- Slide 11: The Bailout -->
+            <div class="slide" data-duration="45">
+                <div class="slide-background slide-bg-protest"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE BAILOUT</h1>
+                    <h2>Socialism for the Rich, Capitalism for the Poor</h2>
+                    <div class="bailout-hypocrisy">
+                        <div class="hypocrisy-side">
+                            <h3>For Wall Street:</h3>
+                            <div class="bailout-amount">$700 Billion</div>
+                            <div class="bailout-label">TARP Authorized</div>
+                            <div class="bailout-bonus">+ Executive bonuses still paid!</div>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="hypocrisy-side">
+                            <h3>For Homeowners:</h3>
+                            <div class="bailout-amount">$75 Billion</div>
+                            <div class="bailout-label">Home Affordable Modification Program</div>
+                            <div class="bailout-bonus">*Most programs failed</div>
+                        </div>
+                    </div>
+                    <div class="moral-hazard">
+                        <h3>The New American Dream:</h3>
+                        <p class="dream-text">Privatize the profits when times are good, socialize the losses when things go bad!</p>
+                    </div>
+                    <div class="analogy-box">
+                        <div class="analogy-text">It's like letting your teenager crash your car, then buying them a new BMW while you take the bus to work.</div>
+                    </div>
+                    <p class="sarcasm">"The people who caused the crisis got bonuses. The victims got evicted. Makes perfect sense! 🙃"</p>
+                    <div class="reference">Source: U.S. Treasury Department - TARP Program Reports</div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Aftermath & Lessons -->
+            <div class="slide" data-duration="45">
+                <div class="slide-background slide-bg-recovery"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <h1>THE AFTERMATH</h1>
+                    <h2>The Bill Comes Due</h2>
+                    <div class="final-stats">
+                        <div class="final-stat">
+                            <div class="stat-number">$20+ Trillion</div>
+                            <div class="stat-desc">Global economic output lost</div>
+                        </div>
+                        <div class="final-stat">
+                            <div class="stat-number">10 Years</div>
+                            <div class="stat-desc">Time to full recovery</div>
+                        </div>
+                        <div class="final-stat">
+                            <div class="stat-number">0</div>
+                            <div class="stat-desc">Wall Street executives in jail</div>
+                        </div>
+                    </div>
+                    <div class="lessons-learned">
+                        <h3>Lessons Learned:</h3>
+                        <ul>
+                            <li>When banks get too big to fail, they become too big to exist</li>
+                            <li>Regulation exists for a reason (shocking, we know)</li>
+                            <li>If it sounds too good to be true, it probably involves derivatives</li>
+                            <li>The house always wins - unless the house is leveraged 40:1</li>
+                        </ul>
+                    </div>
+                    <div class="final-message">
+                        <p class="final-quote">"Those who don't learn from history are doomed to repeat it."</p>
+                        <p class="final-warning">Unfortunately, those who DO learn from history are also doomed to watch others repeat it.</p>
+                    </div>
+                    <div class="references-section">
+                        <h3>References & Sources:</h3>
+                        <div class="references-grid">
+                            <div>• Federal Reserve Bank of St. Louis Economic Data (FRED)</div>
+                            <div>• Bureau of Labor Statistics - Employment Statistics</div>
+                            <div>• U.S. Treasury Department - TARP Program Reports</div>
+                            <div>• Federal Deposit Insurance Corporation (FDIC) - Failed Bank List</div>
+                            <div>• International Monetary Fund - World Economic Outlook</div>
+                            <div>• Congressional Budget Office - Economic Impact Studies</div>
+                            <div>• RealtyTrac - Foreclosure Market Reports</div>
+                            <div>• S&P Case-Shiller Home Price Index</div>
+                            <div>• Bank for International Settlements - Global Financial Statistics</div>
+                            <div>• Federal Reserve Board - Flow of Funds Accounts</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
